@@ -1,4 +1,5 @@
 export const publishedBlogArticleSlugs = [
+  "analyse-cbd-contaminants-perimetre-recherche",
   "graines-fleurs-cbd-pollinisation-observation",
   "trier-emballages-commande-cbd",
   "fleurs-cbd-volume-masse-structure",

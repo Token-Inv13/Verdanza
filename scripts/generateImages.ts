@@ -121,6 +121,9 @@ const blogImageSources: Record<
   string,
   { label: string; sources?: string[]; kind?: "collage" | "analysis" | "aroma" | "driving" | "packaging" }
 > = {
+  "analyse-cbd-contaminants-perimetre-recherche": {
+    label: "Périmètre des analyses de contaminants",
+  },
   "graines-fleurs-cbd-pollinisation-observation": {
     label: "Graines et observation des fleurs de chanvre",
   },
