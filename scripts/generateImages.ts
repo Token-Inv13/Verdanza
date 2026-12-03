@@ -121,6 +121,9 @@ const blogImageSources: Record<
   string,
   { label: string; sources?: string[]; kind?: "collage" | "analysis" | "aroma" | "driving" | "packaging" }
 > = {
+  "cbd-cbda-cbd-total-rapport-analyse": {
+    label: "CBD, CBDA et valeur totale d'analyse",
+  },
   "analyse-cbd-contaminants-perimetre-recherche": {
     label: "Périmètre des analyses de contaminants",
   },

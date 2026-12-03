@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:06:59.685Z",
+  "generatedAt": "2026-12-03T07:13:45.243Z",
   "productImages": [
     {
       "productId": "resin-golden-static",
@@ -906,6 +906,31 @@
     }
   ],
   "blogImages": [
+    {
+      "articleSlug": "cbd-cbda-cbd-total-rapport-analyse",
+      "articleTitle": "CBD, CBDA et CBD total : lire les lignes d'une analyse",
+      "artDirection": "verdanza-editorial",
+      "variants": [
+        {
+          "src": "/images/blog/cbd-cbda-cbd-total-rapport-analyse-editorial-1x1.webp",
+          "width": 800,
+          "height": 800,
+          "bytes": 106462
+        },
+        {
+          "src": "/images/blog/cbd-cbda-cbd-total-rapport-analyse-editorial-4x3.webp",
+          "width": 1040,
+          "height": 780,
+          "bytes": 140804
+        },
+        {
+          "src": "/images/blog/cbd-cbda-cbd-total-rapport-analyse-editorial-16x9.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 202280
+        }
+      ]
+    },
     {
       "articleSlug": "analyse-cbd-contaminants-perimetre-recherche",
       "articleTitle": "Analyse CBD : que couvre une recherche de contaminants ?",
@@ -1954,6 +1979,6 @@
     "productDetailBytes": 1906594,
     "staticSourceBytes": 2177258,
     "staticLargestBytes": 224006,
-    "blogImageBytes": 8628632
+    "blogImageBytes": 9078178
   }
 }

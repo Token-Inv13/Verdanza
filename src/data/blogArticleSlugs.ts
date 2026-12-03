@@ -1,4 +1,5 @@
 export const publishedBlogArticleSlugs = [
+  "cbd-cbda-cbd-total-rapport-analyse",
   "analyse-cbd-contaminants-perimetre-recherche",
   "graines-fleurs-cbd-pollinisation-observation",
   "trier-emballages-commande-cbd",
